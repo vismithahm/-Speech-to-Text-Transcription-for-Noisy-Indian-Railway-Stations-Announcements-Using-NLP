@@ -1,0 +1,9 @@
+faster-whisper
+librosa
+soundfile
+noisereduce
+langdetect
+language-tool-python
+streamlit
+numpy
+tqdm
